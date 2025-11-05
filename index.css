@@ -1,0 +1,43 @@
+
+h1{
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    justify-content: center;
+}
+
+.cuadrado {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+    background-color: lightgray;
+    border-radius: 10px;
+}
+
+.circulo {
+    background-color: lightgray;
+    border-radius: 50%;
+}
+
+a{
+    text-align: center;
+    justify-content: center;
+    font-family: 'Arial', sans-serif;
+    color: #666;
+    margin-top: 20px;
+    display: block;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+
+
+a:hover {
+    color: black;
+}
